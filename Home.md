@@ -1,1 +1,19 @@
-Welcome to the HANA wiki!
+Inicializace repozitare:
+
+git init
+git status
+git remote –v
+
+git add .
+
+git commit -m "new comment to procedure"
+git log –g
+
+--pull deleted files back to working directory
+**git checkout – test**
+**git reset --hard**
+**git touch .ignore**
+
+Untracked files:
+
+git rm --cached ._SYS_REGI_settings/*.*
