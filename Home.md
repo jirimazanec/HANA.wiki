@@ -6,11 +6,11 @@ _git status_
 
 _git remote –v_
 
+_git add ._
 
-git add .
+_git commit -m "new comment to procedure"_
 
-git commit -m "new comment to procedure"
-git log –g
+_git log –g_
 
 --pull deleted files back to working directory
    git checkout – test
