@@ -1,7 +1,9 @@
 Inicializace repozitare:
 
 _git init_
+
 _git status_
+
 _git remote –v_
 
 
