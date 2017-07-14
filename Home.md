@@ -1,8 +1,9 @@
 Inicializace repozitare:
 
-git init
-git status
-git remote –v
+_git init_
+_git status_
+_git remote –v_
+
 
 git add .
 
