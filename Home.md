@@ -1,4 +1,4 @@
-# Inicializace repozitare:
+### Inicializace repozitare:
 
 _git init_
 
