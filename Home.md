@@ -12,16 +12,16 @@ _git commit -m "new comment to procedure"_
 
 _git log –g_
 
-Pull deleted files back to working directory
+### Pull deleted files back to working directory
 
 _git checkout – test_
 
 _git reset --hard_
 
--- create new file
+### create new file
 
 _git touch .ignore_
 
-Untracked files:
+### Untracked files:
 
 git rm --cached ._SYS_REGI_settings/*.*
