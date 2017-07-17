@@ -13,9 +13,11 @@ _git commit -m "new comment to procedure"_
 _git log –g_
 
 --pull deleted files back to working directory
-   git checkout – test
-   git reset --hard
-   git touch .ignore
+_git checkout – test_
+_git reset --hard_
+
+-- create new file
+_git touch .ignore_
 
 Untracked files:
 
